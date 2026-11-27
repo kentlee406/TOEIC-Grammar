@@ -66,3 +66,4 @@ TOEIC（Test of English for International Communication）Listening & Reading �
 14. [副詞子句](14-副詞子句.md)
 15. [名詞子句](15-名詞子句.md)
 16. [介係詞](16-介係詞.md)
+17. [插入句子（Part 6、7）](17-插入句子.md)
