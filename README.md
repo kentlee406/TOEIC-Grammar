@@ -67,3 +67,7 @@ TOEIC（Test of English for International Communication）Listening & Reading �
 15. [名詞子句](15-名詞子句.md)
 16. [介係詞](16-介係詞.md)
 17. [插入句子（Part 6、7）](17-插入句子.md)
+18. [Part 3 解題技巧（簡短對話）](<18-Part 3解題技巧.md>)
+19. [Part 4 解題技巧（簡短獨白）](<19-Part 4解題技巧.md>)
+20. [Part 7 解題技巧（單篇閱讀）](<20-Part 7解題技巧(單篇閱讀).md>)
+21. [Part 7 解題技巧（多篇閱讀）](<21-Part 7解題技巧(多篇閱讀).md>)
